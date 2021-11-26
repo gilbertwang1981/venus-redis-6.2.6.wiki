@@ -9,7 +9,7 @@ export VENUS_SLOWLOG_DB_NAME=
 
 ### 3. please prepare your redis configuration file such as standard redis configuration file.
 
-### as default, the slow logs will not be persisted into the database, please telnet onto the redis server and use the following command to enable this function.
+### 4. as default, the slow logs will not be persisted into the database, please telnet onto the redis server and use the following command to enable this function.
 
 Trying 172.16.40.120...
 Connected to 172.16.40.120.
@@ -25,7 +25,7 @@ Escape character is '^]'.
 venus-slowlog-persistence 0
 +OK
 
-### 4. you can use the following command to query the history slow logs from the database.
+### 5. you can use the following command to query the history slow logs from the database.
 
 Trying 172.16.40.120...
 Connected to 172.16.40.120.
