@@ -1,9 +1,5 @@
 # how to use?
-### 1. configure the environment variables.
-export VENUS_SLOWLOG_DB_HOST=
-export VENUS_SLOWLOG_DB_USER_NAME=
-export VENUS_SLOWLOG_DB_PASS=
-export VENUS_SLOWLOG_DB_NAME=
+### 1. configure the environment variables, including VENUS_SLOWLOG_DB_HOST,VENUS_SLOWLOG_DB_USER_NAME,VENUS_SLOWLOG_DB_PASS and VENUS_SLOWLOG_DB_NAME.
 
 ### 2. create table for venus redis server,please find the sql file in the source folder.(venus-redis.sql)
 
@@ -11,35 +7,35 @@ export VENUS_SLOWLOG_DB_NAME=
 
 ### 4. as default, the slow logs will not be persisted into the database, please telnet onto the redis server and use the following command to enable this function.
 
-Trying 172.16.40.120...
-Connected to 172.16.40.120.
-Escape character is '^]'.
-venus-slowlog-persistence 1
-+OK
+`Trying 172.16.40.120...`
+`Connected to 172.16.40.120.`
+`Escape character is '^]'.`
+`venus-slowlog-persistence 1`
+`+OK`
 
 if you want to disable this function, please set this variable into 0.
 
-Trying 172.16.40.120...
-Connected to 172.16.40.120.
-Escape character is '^]'.
-venus-slowlog-persistence 0
-+OK
+`Trying 172.16.40.120...`
+`Connected to 172.16.40.120.`
+`Escape character is '^]'.`
+`venus-slowlog-persistence 0`
+`+OK`
 
 ### 5. you can use the following command to query the history slow logs from the database.
 
-Trying 172.16.40.120...
-Connected to 172.16.40.120.
-Escape character is '^]'.
-venus-slowlog-get 1
-$1214
-get aaa 37 
-set aaa 3424324324324324324324324324234324 26 
-get aaa 7 
-config set slowlog-log-slower-than 1 6 
-LRANGE mylist 0 599 34 
-LRANGE mylist 0 599 33 
-LRANGE mylist 0 599 33 
-LRANGE mylist 0 599 30 
-LRANGE mylist 0 599 30 
-LRANGE mylist 0 599 30 
+`Trying 172.16.40.120...`
+`Connected to 172.16.40.120.`
+`Escape character is '^]'.`
+`venus-slowlog-get 1`
+`214`
+`get aaa 37 `
+`set aaa 3424324324324324324324324324234324 26 `
+`get aaa 7 `
+`config set slowlog-log-slower-than 1 6 `
+`LRANGE mylist 0 599 34 `
+`LRANGE mylist 0 599 33 `
+`LRANGE mylist 0 599 33 `
+`LRANGE mylist 0 599 30 `
+`LRANGE mylist 0 599 30 `
+`LRANGE mylist 0 599 30 `
 
