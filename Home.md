@@ -1,15 +1,15 @@
 # how to use?
-## configure the environment variables.
+### configure the environment variables.
 export VENUS_SLOWLOG_DB_HOST=
 export VENUS_SLOWLOG_DB_USER_NAME=
 export VENUS_SLOWLOG_DB_PASS=
 export VENUS_SLOWLOG_DB_NAME=
 
-## create table for venus redis server,please find the sql file in the source folder.(venus-redis.sql)
+### create table for venus redis server,please find the sql file in the source folder.(venus-redis.sql)
 
-## please prepare your redis configuration file such as standard redis configuration file.
+### please prepare your redis configuration file such as standard redis configuration file.
 
-## as default, the slow logs will not be persisted into the database, please telnet onto the redis server and use the following command to enable this function.
+### as default, the slow logs will not be persisted into the database, please telnet onto the redis server and use the following command to enable this function.
 
 Trying 172.16.40.120...
 Connected to 172.16.40.120.
@@ -25,7 +25,7 @@ Escape character is '^]'.
 venus-slowlog-persistence 0
 +OK
 
-## you can use the following command to query the history slow logs from the database.
+### you can use the following command to query the history slow logs from the database.
 
 Trying 172.16.40.120...
 Connected to 172.16.40.120.
