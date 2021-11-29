@@ -1,7 +1,7 @@
 # how to use?
 
 ### 1. configure the environment variables, including that 
-VENUS_SLOWLOG_DB_HOST,VENUS_SLOWLOG_DB_USER_NAME,VENUS_SLOWLOG_DB_PASS and VENUS_SLOWLOG_DB_NAME.
+VENUS_SLOWLOG_DB_HOST,VENUS_SLOWLOG_DB_USER_NAME,VENUS_SLOWLOG_DB_PASS, VENUS_SLOWLOG_DB_NAME.VENUS_MONITOR_DB_HOST,VENUS_MONITOR_DB_USER_NAME,VENUS_MONITOR_DB_PASS,VENUS_MONITOR_DB_PORT and VENUS_MONITOR_DB_NAME.
 
 ### 2. create table for venus redis server,please find the sql file in the source folder.(venus-redis.sql)
 
